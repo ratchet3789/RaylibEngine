@@ -1,0 +1,8 @@
+.vs/*
+.idea/*
+[Bb]uild/*
+_BUILD
+out/*
+._*
+/_ReSharper.Caches/*
+/Build_x64/

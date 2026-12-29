@@ -1,0 +1,21 @@
+﻿// Shooter_Raylib.cpp : Defines the entry point for the application.
+//
+
+#include "Shooter_Raylib.h"
+#include "Tools/IniParser.h"
+#include "Core/Window.h"
+#include "Core/LevelSerializer.h"
+
+#include <string>
+#include <iostream>
+
+int main()
+{
+	World* DefaultWorld = g_LevelSerializer.Load("DefaultLevel.json");
+	if (!DefaultWorld)
+	{
+		return 10;
+	}
+	g_Window.CreateWindow();
+	return 0;
+}
